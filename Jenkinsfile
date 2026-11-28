@@ -8,7 +8,7 @@ pipeline {
 
     environment {
         APP_NAME       = "express-login-ui"
-        IMAGE_NAME     = "sandhyamandlik/express-login-ui"
+        IMAGE_NAME     = "sandhyanm21/express-login-ui"
         CONTAINER_PORT = "3000"
         HOST_PORT      = "3000"
     }
